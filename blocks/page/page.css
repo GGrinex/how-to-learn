@@ -4,3 +4,8 @@
   margin: 0 auto;
   font-family: 'Helvetica Neue', Arial, sans-serif;
 }
+
+.page :focus-visible {
+  outline: 3px solid #e67a00;
+  outline-offset: 4px;
+}
